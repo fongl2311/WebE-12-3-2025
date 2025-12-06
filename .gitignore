@@ -4,6 +4,11 @@
 /node_modules
 /.pnp
 .pnp.js
+# Ignore node_modules trong backend
+/backend/node_modules/
+
+# Ignore mongodbdata
+/backend/mongodbdata/
 
 # testing
 /coverage
